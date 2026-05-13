@@ -1,2 +1,2 @@
 # cyberrange-tools
-Tools for a Cyber-Range Exercise
+Tools for use during Cyber-Range exercises
